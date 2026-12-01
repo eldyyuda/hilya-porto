@@ -1,0 +1,23 @@
+---
+import SectionHeading from "./SectionHeading.astro";
+
+const pillars = [
+  ["PILLAR_01", "URBAN SCALE", "Algorithmic Hydrology & Sponge Cities", "Pioneered at MIT LCAU: decentralized stormwater modeling using algorithmic terrain grading to reduce peak runoff volume by 94% across 100-year rainfall thresholds.", "18.4M Gal/Yr", "WATER ATTENUATED"],
+  ["PILLAR_02", "HIGH-DENSITY", "Biophilic Roofs & Microclimates", "High-elevation wind vortex engineering and high-transpiration botanical layouts. Reduces ambient heat island effect by 3.8°C while meeting 450kg/m² structural limits.", "-3.8°C Temp", "HEAT ISLAND REDUCTION"],
+  ["PILLAR_03", "DELIVERY / BIM", "BIM LOD 350 & Civil Documentation", "Rigorous technical integration across Revit Landscape BIM, Civil 3D surfaces, and structural MEP interfaces. 100% CD package delivery with zero on-site change variances.", "100% On-Budget", "CD COORDINATION"],
+];
+---
+
+<section class="pillars section-pad" id="research">
+  <SectionHeading eyebrow="[ RESEARCH & DELIVERY FRAMEWORK ]" title="Three Core Ecological Urbanism Pillars" copy="Synthesizing MIT computational modeling with landscape performance metrics and physical CD delivery." />
+  <div class="pillar-grid">
+    {pillars.map((pillar) => (
+      <article class="pillar-card">
+        <div class="card-meta"><b>{pillar[0]}</b><span>{pillar[1]}</span></div>
+        <h3>{pillar[2]}</h3>
+        <p>{pillar[3]}</p>
+        <footer><strong>{pillar[4]}</strong><span>{pillar[5]}</span></footer>
+      </article>
+    ))}
+  </div>
+</section>

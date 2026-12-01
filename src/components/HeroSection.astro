@@ -1,0 +1,63 @@
+---
+const facts = [
+  ["10+ Yrs", "CAPITAL DELIVERY"],
+  ["MIT SA+P", "SMARCHS URBANISM ’17"],
+  ["PLA + AICP", "DUAL CREDENTIALED"],
+  ["ASLA ’24", "NATIONAL HONOR AWARD"],
+];
+const specs = [
+  ["Alma Mater", "MIT (SMArchS / Course 11)"],
+  ["Research Lab", "MIT Leventhal Center (LCAU)"],
+  ["Target Role", "Principal / Studio Director"],
+  ["Hubs", "Boston · NYC · London"],
+  ["Portfolio Capital", "$60M+ Delivered Value"],
+];
+---
+
+<section class="meta-bar">
+  <span><i></i> MIT School of Architecture + Planning Alumna · Principal Candidate ’25</span>
+  <span>PLA Lic: NY-008412 / MA-004218 · UK CMLI · AICP Certified</span>
+  <span>Spec Ref: LCAU-MIT-2025.v4</span>
+  <button data-scroll="research">[ MIT Papers & Thesis ] <img src="/assets/34aad.svg" alt="" /></button>
+</section>
+
+<section class="hero section-pad" id="overview">
+  <div class="hero-main">
+    <div class="eyebrow">MIT SA+P · LEVENTHAL CENTER FOR ADVANCED URBANISM FELLOW · SMARCHS ’17</div>
+    <h1>Hilya Mumtaza F, <em>PLA, ASLA, AICP</em></h1>
+    <h3>Senior Ecological Masterplanner & Computational Hydrologist</h3>
+    <p class="hero-copy">Synthesizing MIT School of Architecture + Planning’s computational rigor with decade-long executive delivery. Specializing in parametric climate adaptation, coastal surge hydrodynamic modeling, and high-density post-industrial urban biophilic systems across Cambridge, New York, and London.</p>
+    <div class="hero-links">
+      <button data-scroll="research">MIT SA+P / LCAU <span>Research Fellow ’15–17</span></button>
+      <button data-scroll="monographs">ASLA National Honor <span>Award Recipient ’24</span></button>
+    </div>
+    <div class="quick-facts">
+      {facts.map(([value, label]) => <div><strong>{value}</strong><span>{label}</span></div>)}
+    </div>
+    <div class="hero-actions">
+      <button class="button dark" data-scroll="cv">DOWNLOAD FULL CV DOSSIER <img src="/assets/d52b3.svg" alt="" /></button>
+      <button class="button line" data-scroll="monographs">EXPLORE MONOGRAPH DRAWINGS <img src="/assets/7d252.svg" alt="" /></button>
+      <button class="button line" data-scroll="contact">INQUIRE / INTERVIEW ACCESS <img src="/assets/b35e2.svg" alt="" /></button>
+    </div>
+  </div>
+  <aside class="hero-aside">
+    <div class="aside-head"><span>EXECUTIVE SPEC SHEET</span><b>Candidate Q1/Q2 ’25</b></div>
+    <p>Proven track record leading complex technical coordination across Civil 3D, GIS topological grading, structural civil works, and BIM LOD 350 packages.</p>
+    <dl>{specs.map(([term, detail]) => <div><dt>{term}</dt><dd>{detail}</dd></div>)}</dl>
+    <div class="diagram">
+      <div class="eyebrow">COMPUTATIONAL & BUILT DISTRIBUTION</div>
+      <div class="diagram-bars"><span style="width:40%"></span><span style="width:33%"></span><span style="width:27%"></span></div>
+      <small>CIVIC 40% · BIOPHILIC 33% · WETLAND 27%</small>
+      <img src="/assets/c0f4e.svg" alt="" />
+    </div>
+  </aside>
+  <div class="feature-strip">
+    <div class="eyebrow">CATALOG 01 // MIT LCAU RESEARCH CASE STUDY · ASLA HONOR AWARD ’24</div>
+    <div>
+      <span>POST-INDUSTRIAL HYDROLOGY · BUILT 2024</span>
+      <h3>Aurora Civic Plaza & Algorithmic Botanical Terraces</h3>
+      <p>A 6.2-acre railyard conversion utilizing parametric grading algorithms to capture 100-year storm surges through a 1,200m² biological retention water table.</p>
+    </div>
+    <button data-scroll="monographs">INSPECT MONOGRAPH <img src="/assets/d89cc.svg" alt="" /></button>
+  </div>
+</section>

@@ -1,0 +1,60 @@
+---
+const nav = [
+  ["overview", "00 // OVERVIEW"],
+  ["monographs", "01 // MONOGRAPHS"],
+  ["research", "02 // RESEARCH"],
+  ["tooling", "03 // TECH STACK"],
+  ["cv", "04 // CV & HONORS"],
+];
+---
+
+<header class="site-header">
+  <button class="brand" data-scroll="overview" aria-label="Back to overview">
+    <span class="brand-mark">HM</span>
+    <span>
+      <strong>HILYA MUMTAZA F</strong>
+      <small>MIT SA+P SMARCHS · PLA · ASLA · AICP</small>
+    </span>
+  </button>
+  <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="main-navigation">MENU</button>
+  <nav class="nav" id="main-navigation" aria-label="Main navigation">
+    {nav.map(([id, label], index) => (
+      <button data-scroll={id} data-nav={id} class={index === 0 ? "active" : ""}>{label}</button>
+    ))}
+  </nav>
+  <button class="header-cta" data-scroll="contact"><i></i> CONFIDENTIAL DOSSIER [PDF]</button>
+</header>
+
+<script>
+  const nav = document.querySelector(".nav");
+  const toggle = document.querySelector<HTMLButtonElement>("[data-menu-toggle]");
+
+  toggle?.addEventListener("click", () => {
+    const open = nav?.classList.toggle("open") ?? false;
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+
+  document.querySelectorAll<HTMLElement>("[data-scroll]").forEach((control) => {
+    control.addEventListener("click", () => {
+      document.getElementById(control.dataset.scroll ?? "")?.scrollIntoView({ behavior: "smooth" });
+      nav?.classList.remove("open");
+      toggle?.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        document.querySelectorAll("[data-nav]").forEach((item) => item.classList.remove("active"));
+        document.querySelector(`[data-nav="${entry.target.id}"]`)?.classList.add("active");
+      });
+    },
+    { rootMargin: "-20% 0px -70%" },
+  );
+
+  ["overview", "monographs", "research", "tooling", "cv"].forEach((id) => {
+    const section = document.getElementById(id);
+    if (section) observer.observe(section);
+  });
+</script>

@@ -1,11 +1,26 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import HeroSection from "../components/HeroSection.astro";
+import ResearchSection from "../components/ResearchSection.astro";
+import PortfolioSection from "../components/PortfolioSection.astro";
+import CredentialsSection from "../components/CredentialsSection.astro";
+import CareerSection from "../components/CareerSection.astro";
+import ContactSection from "../components/ContactSection.astro";
+import SiteFooter from "../components/SiteFooter.astro";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="Hilya Mumtaza F — Computational Hydrology & Masterplanning" description="MIT-trained ecological masterplanner and computational hydrologist portfolio.">
+  <div class="site-shell">
+    <SiteHeader />
+    <main>
+      <HeroSection />
+      <ResearchSection />
+      <PortfolioSection />
+      <CredentialsSection />
+      <CareerSection />
+      <ContactSection />
+    </main>
+    <SiteFooter />
+  </div>
+</BaseLayout>

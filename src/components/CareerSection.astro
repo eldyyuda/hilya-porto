@@ -1,0 +1,25 @@
+---
+import SectionHeading from "./SectionHeading.astro";
+
+const roles = [
+  ["2021 — Present", "3.5 YEARS · LONDON, UK", "Associate Landscape Architect & Studio Lead", "FOSTER + BIOLANDSCAPES", "Lead an 8-person design team delivering complex post-industrial public realm projects across the UK and Northern Europe. Accountable for client management, planning appeals, design review, and full construction administration on projects valued between £12M and £45M."],
+  ["2017 — 2021", "4 YEARS · BOSTON & NEW YORK", "Senior Urban Designer & Project Landscape Architect", "SASAKI / GUSTAFSON STUDIO", "Managed technical documentation and construction drawing sets for high-profile public urban spaces, institutional roof decks, and botanical parks. Coordinated grading, storm runoff retention, hardscape and structural interfaces."],
+  ["2015 — 2017", "2 YEARS · CAMBRIDGE, MA", "Research Fellow · Computational Urbanism", "MIT LEVENTHAL CENTER", "Developed algorithmic hydrology frameworks and GIS-to-Grasshopper workflows for regional climate adaptation research, culminating in a distinguished SMArchS thesis."],
+];
+---
+
+<section class="timeline section-pad" id="cv">
+  <SectionHeading eyebrow="[ CHRONOLOGICAL RECORD ]" title="Professional Trajectory & Leadership" copy="Ten years directing progressive teams across high-profile landscape design, engineering consortia, and MIT academic research initiatives." />
+  <div class="roles">
+    {roles.map((role) => (
+      <article>
+        <aside><b>{role[0]}</b><span>{role[1]}</span></aside>
+        <div>
+          <header><h3>{role[2]}</h3><em>{role[3]}</em></header>
+          <p>{role[4]}</p>
+          <div class="tags"><span>TEAM DIRECTION</span><span>TECHNICAL DELIVERY</span><span>CLIMATE ADAPTATION</span></div>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

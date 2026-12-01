@@ -1,46 +1,29 @@
-# Astro Starter Kit: Basics
+# Hilya Mumtaza F Portfolio
+
+Static Astro portfolio site.
+
+## Local development
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev
+npm run build
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The production build is written to `dist/`. `npm run preview` serves that build locally; it does not create a Cloudflare deployment.
 
-## 🚀 Project Structure
+## Cloudflare Pages
 
-Inside of your Astro project, you'll see the following folders and files:
+Configure the Pages project with:
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- Framework preset: **Astro**
+- Root directory: `/`
+- Build command: `npm run build`
+- Build output directory: `dist`
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+The `.nvmrc` file pins Node.js to `22.23.4`, matching the minimum version required by this project. If the build environment does not read `.nvmrc`, set `NODE_VERSION=22.23.4` under **Settings → Variables and Secrets** for both production and preview builds.
 
-## 🧞 Commands
+Connect the repository to Pages, select the production branch, and enable preview deployments for other branches. Pushing a commit to a non-production branch then creates a preview deployment.
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+This site uses Astro's static output, so a Cloudflare adapter or Wrangler configuration is not required for Pages.

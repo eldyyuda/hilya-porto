@@ -1,0 +1,28 @@
+---
+const projects = ["01 · Aurora Civic Plaza", "02 · Canary Wharf Rooftop", "03 · Vanguard Estuary"];
+const credentials = ["MIT SA+P SMArchS ’17", "LCAU Fellow", "PLA Lic. NY & MA", "ASLA Member", "AICP Certified", "SITES AP"];
+---
+
+<footer class="footer">
+  <div class="footer-brand">
+    <div><span class="brand-mark">HM</span><h3>Hilya Mumtaza F Studio<small>COMPUTATIONAL HYDROLOGY & MASTERPLANNING</small></h3></div>
+    <p>Synthesizing MIT computational topology with regenerative hydrological systems for institutional masterplans, post-industrial waterfronts, and biophilic public realms.</p>
+  </div>
+  <div>
+    <div class="eyebrow">[ 01 // DOSSIER & PROJECTS ]</div>
+    {projects.map((project) => <button data-scroll="monographs">{project}<span>↗</span></button>)}
+  </div>
+  <div>
+    <div class="eyebrow">[ 02 // CREDENTIALS ]</div>
+    {credentials.map((credential) => <span class="credential">{credential}</span>)}
+  </div>
+  <div class="footer-base">
+    <span>© 2025 HILYA MUMTAZA F</span>
+    <span>CAMBRIDGE · NEW YORK · LONDON</span>
+    <button data-back-to-top>BACK TO TOP <img src="/assets/afc42.svg" alt="" /></button>
+  </div>
+</footer>
+
+<script>
+  document.querySelector("[data-back-to-top]")?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+</script>
